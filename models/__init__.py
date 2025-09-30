@@ -1,0 +1,1 @@
+from .transformer_wan_s2v import WanS2VTransformer3DModel
